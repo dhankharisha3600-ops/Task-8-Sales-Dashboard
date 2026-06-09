@@ -1,0 +1,4 @@
+1. Technology category generated the highest sales.
+2. Central region recorded the highest sales.
+3. Sales showed an increasing trend over the months.
+4. Office Supplies contributed less revenue than Technology and Furniture.
